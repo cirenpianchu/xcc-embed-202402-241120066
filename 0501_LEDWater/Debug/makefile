@@ -60,8 +60,8 @@ all: main-build
 main-build: 0501_LEDWater.elf secondary-outputs
 
 # Tool invocations
-0501_LEDWater.elf 0501_LEDWater.map: $(OBJS) $(USER_OBJS) D:\qianrushi\0501_LEDWater\STM32F407ZETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "0501_LEDWater.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\qianrushi\0501_LEDWater\STM32F407ZETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="0501_LEDWater.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+0501_LEDWater.elf 0501_LEDWater.map: $(OBJS) $(USER_OBJS) D:\qianrushi\xcc-embed-202402-241120066\0501_LEDWater\STM32F407ZETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "0501_LEDWater.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\qianrushi\xcc-embed-202402-241120066\0501_LEDWater\STM32F407ZETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="0501_LEDWater.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
